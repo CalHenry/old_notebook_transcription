@@ -3,6 +3,9 @@ notebooks/
 *.pdf
 *.epub
 *typ
+notes.md
+
+
 
 # Python-generated files
 __pycache__/

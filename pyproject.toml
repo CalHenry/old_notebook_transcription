@@ -1,0 +1,25 @@
+[project]
+name = "carnet-papy"
+version = "0.1.0"
+description = "Small project to do OCR on an old french handwritten notebook"
+readme = "README.md"
+authors = [
+    { name = "Calixte Henry", email = "131826512+CalHenry@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lmstudio>=1.5.0",
+    "pdf2image>=1.17.0",
+]
+
+[project.optional-dependencies]
+craft = [
+    "marimo>=0.25.2",
+]
+
+[project.scripts]
+carnet-papy = "carnet_papy:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
